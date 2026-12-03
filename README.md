@@ -8,7 +8,7 @@
 
 <a href="mailto:mahadihasantanmay.2002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/mahadihasantanmay/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://mahadi-portfolio-sigma.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://mahadihasantanmay.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 
@@ -78,7 +78,7 @@ Bangla daily planner & reminder — tasks, recurring to-dos, habit streaks, focu
 <td width="50%" valign="top">
 
 ### 🌐 [mahadi-portfolio](https://github.com/mahadi2002/mahadi-portfolio)
-My personal portfolio site — [live at mahadi-portfolio-sigma.vercel.app](https://mahadi-portfolio-sigma.vercel.app).
+My personal portfolio site — [live at mahadihasantanmay.com](https://mahadihasantanmay.com).
 <br/><sub>`TypeScript`</sub>
 
 </td>
