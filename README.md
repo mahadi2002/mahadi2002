@@ -47,7 +47,7 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 <br/>
 
 ### 🌐 [mahadi-portfolio](https://github.com/mahadi2002/mahadi-portfolio)
-<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/mahadi-portfolio.svg" width="100%" alt="mahadi-portfolio: visitor lands → browses work and research → views live CV page → downloads CV or messages"/>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/mahadi-portfolio.svg?v=2" width="100%" alt="mahadi-portfolio: visitor lands → browses work and research → views live CV page → downloads CV or messages"/>
 [Live at mahadihasantanmay.com](https://mahadihasantanmay.com) · <sub>`TypeScript`</sub>
 
 <br/>
@@ -55,13 +55,13 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 ## 🎓 University Projects
 
 ### 📅 [রুটিন (routine)](https://github.com/mahadi2002/routine)
-<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/routine.svg" width="100%" alt="routine: your schedule and deadlines → stored offline-first → synced across devices → today's view"/>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/routine.svg?v=2" width="100%" alt="routine: your schedule and deadlines → stored offline-first → synced across devices → today's view"/>
 <sub>`TypeScript`</sub>
 
 <br/>
 
 ### 💸 [room-split](https://github.com/mahadi2002/room-split)
-<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/room-split.svg" width="100%" alt="room-split: add an expense → auto-split roommates → who owes what → settle up"/>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/room-split.svg?v=2" width="100%" alt="room-split: add an expense → auto-split roommates → who owes what → settle up"/>
 <sub>`TypeScript`</sub>
 
 <br/>
