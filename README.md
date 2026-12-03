@@ -34,62 +34,39 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🧩 [build-studio](https://github.com/mahadi2002/build-studio)
-A Claude Code skill that takes an idea to a deployed, documented product for a one-person team — gates, stack choice, 51 role guides, free tiers by default.
-<br/><sub>`Shell`</sub>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/build-studio.svg" width="100%" alt="build-studio: idea → validation gates → stack + 51 role guides → deployed and documented"/>
+<sub>`Shell`</sub>
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### 📊 [claude-token-analyzer](https://github.com/mahadi2002/claude-token-analyzer)
-<img src="https://raw.githubusercontent.com/mahadi2002/claude-token-analyzer/main/docs/day-light.png" height="160" alt="claude-token-analyzer dashboard"/>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/claude-token-analyzer.svg" width="100%" alt="claude-token-analyzer: local logs → parsed with no API calls → usage and leak analysis → dashboard and daily tips"/>
+<sub>`Python`</sub>
 
-Local Claude Code usage dashboard and token-leak analyzer — day/week/month/year views, 5-hour windows, daily tips. No tokens spent to run it.
-<br/><sub>`Python`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
 ### 📅 [রুটিন (routine)](https://github.com/mahadi2002/routine)
-Unofficial trimester planner for university students — class routine, assessments, deadlines, offline-first with sync.
-<br/><sub>`TypeScript`</sub>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/routine.svg" width="100%" alt="routine: your schedule and deadlines → stored offline-first → synced across devices → today's view"/>
+<sub>`TypeScript`</sub>
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### 💸 [room-split](https://github.com/mahadi2002/room-split)
-<img src="https://raw.githubusercontent.com/mahadi2002/room-split/main/docs/screenshots/balances-360.png" height="160" alt="room-split balances screen"/>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/room-split.svg" width="100%" alt="room-split: add an expense → auto-split roommates → who owes what → settle up"/>
+<sub>`TypeScript`</sub>
 
-Split shared costs with roommates — a small phone-first web app on Cloudflare Pages + D1, in English and Bangla.
-<br/><sub>`TypeScript`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
 ### ✅ [দিনসাথী (dinsathi)](https://github.com/mahadi2002/dinsathi)
-Bangla daily planner & reminder — tasks, recurring to-dos, habit streaks, focus timer. PHP 8.2, zero dependencies.
-<br/><sub>`PHP`</sub>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/dinsathi.svg" width="100%" alt="dinsathi: tasks and habits → daily tracking → streaks and focus timer → daily review"/>
+<sub>`PHP`</sub>
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### 🌐 [mahadi-portfolio](https://github.com/mahadi2002/mahadi-portfolio)
-<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/mahadi-portfolio.jpg" height="160" alt="mahadi-portfolio homepage"/>
-
-My personal portfolio site — [live at mahadihasantanmay.com](https://mahadihasantanmay.com).
-<br/><sub>`TypeScript`</sub>
-
-</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/mahadi-portfolio.svg" width="100%" alt="mahadi-portfolio: visitor lands → browses work and research → views live CV page → downloads CV or messages"/>
+[Live at mahadihasantanmay.com](https://mahadihasantanmay.com) · <sub>`TypeScript`</sub>
 
 <br/>
 
