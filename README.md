@@ -32,7 +32,7 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 <br/>
 <br/>
 
-## 🛠️ Personal Projects — dev tools & this profile
+## 🛠️ Personal Projects — dev tools
 
 ### 🧩 [build-studio](https://github.com/mahadi2002/build-studio)
 <img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/build-studio.svg" width="100%" alt="build-studio: idea → validation gates → stack + 51 role guides → deployed and documented"/>
