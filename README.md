@@ -46,6 +46,8 @@ A Claude Code skill that takes an idea to a deployed, documented product for a o
 <td width="50%" valign="top">
 
 ### 📊 [claude-token-analyzer](https://github.com/mahadi2002/claude-token-analyzer)
+<img src="https://raw.githubusercontent.com/mahadi2002/claude-token-analyzer/main/docs/day-light.png" height="160" alt="claude-token-analyzer dashboard"/>
+
 Local Claude Code usage dashboard and token-leak analyzer — day/week/month/year views, 5-hour windows, daily tips. No tokens spent to run it.
 <br/><sub>`Python`</sub>
 
@@ -62,6 +64,8 @@ Unofficial trimester planner for university students — class routine, assessme
 <td width="50%" valign="top">
 
 ### 💸 [room-split](https://github.com/mahadi2002/room-split)
+<img src="https://raw.githubusercontent.com/mahadi2002/room-split/main/docs/screenshots/balances-360.png" height="160" alt="room-split balances screen"/>
+
 Split shared costs with roommates — a small phone-first web app on Cloudflare Pages + D1, in English and Bangla.
 <br/><sub>`TypeScript`</sub>
 
@@ -78,6 +82,8 @@ Bangla daily planner & reminder — tasks, recurring to-dos, habit streaks, focu
 <td width="50%" valign="top">
 
 ### 🌐 [mahadi-portfolio](https://github.com/mahadi2002/mahadi-portfolio)
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/mahadi-portfolio.jpg" height="160" alt="mahadi-portfolio homepage"/>
+
 My personal portfolio site — [live at mahadihasantanmay.com](https://mahadihasantanmay.com).
 <br/><sub>`TypeScript`</sub>
 
