@@ -32,7 +32,7 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 <br/>
 <br/>
 
-## Featured Projects
+## 🛠️ Personal Projects — dev tools & this profile
 
 ### 🧩 [build-studio](https://github.com/mahadi2002/build-studio)
 <img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/build-studio.svg" width="100%" alt="build-studio: idea → validation gates → stack + 51 role guides → deployed and documented"/>
@@ -46,6 +46,14 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 
 <br/>
 
+### 🌐 [mahadi-portfolio](https://github.com/mahadi2002/mahadi-portfolio)
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/mahadi-portfolio.svg" width="100%" alt="mahadi-portfolio: visitor lands → browses work and research → views live CV page → downloads CV or messages"/>
+[Live at mahadihasantanmay.com](https://mahadihasantanmay.com) · <sub>`TypeScript`</sub>
+
+<br/>
+
+## 🎓 University Projects
+
 ### 📅 [রুটিন (routine)](https://github.com/mahadi2002/routine)
 <img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/routine.svg" width="100%" alt="routine: your schedule and deadlines → stored offline-first → synced across devices → today's view"/>
 <sub>`TypeScript`</sub>
@@ -58,15 +66,15 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 
 <br/>
 
-### ✅ [দিনসাথী (dinsathi)](https://github.com/mahadi2002/dinsathi)
-<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/dinsathi.svg" width="100%" alt="dinsathi: tasks and habits → daily tracking → streaks and focus timer → daily review"/>
-<sub>`PHP`</sub>
+### 🏥 [smart-hospital-queue-management-system](https://github.com/mahadi2002/smart-hospital-queue-management-system)
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/smart-hospital-queue-management-system.svg" width="100%" alt="smart-hospital-queue-management-system: patient joins queue → role-based token → live position updates → seen by doctor"/>
+<sub>`JavaScript`</sub>
 
 <br/>
 
-### 🌐 [mahadi-portfolio](https://github.com/mahadi2002/mahadi-portfolio)
-<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/mahadi-portfolio.svg" width="100%" alt="mahadi-portfolio: visitor lands → browses work and research → views live CV page → downloads CV or messages"/>
-[Live at mahadihasantanmay.com](https://mahadihasantanmay.com) · <sub>`TypeScript`</sub>
+### 🧠 [NeuroVerse](https://github.com/mahadi2002/NeuroVerse)
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/neuroverse.svg" width="100%" alt="NeuroVerse: student signs in anonymously → peer forum and mood logs → Llama 3.3 crisis detection → guided support and chatbot"/>
+<sub>`Jupyter Notebook`</sub>
 
 <br/>
 
@@ -75,7 +83,6 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 | App | What it does | Live |
 |---|---|---|
 | [দিনসাথী (dinsathi)](https://github.com/mahadi2002/dinsathi) | Daily planner & habit tracker — tasks, streaks, focus timer | [Open](https://dinsathi.mahadihasantanmay.com/) |
-| [রুটিন (routine)](https://github.com/mahadi2002/routine) | Trimester planner for university students | — |
 | [Bytewise (বাইটওয়াইজ)](https://github.com/mahadi2002/bytewise) | Interactive programming education platform | [Open](https://bytewise.mahadihasantanmay.com/) |
 | [বাগানবন্ধু (gardenbondhu)](https://github.com/mahadi2002/gardenbondhu) | Gardening platform for new gardeners | — |
 | [IELTS Master BD (শব্দ সোপান)](https://github.com/mahadi2002/ielts-master-bd) | Daily-goal IELTS vocabulary with spaced repetition | [Open](https://ielts-master-bd.mahadihasantanmay.com/) |
