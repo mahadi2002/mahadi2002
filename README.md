@@ -70,6 +70,19 @@ I design and ship lightweight, zero-dependency products — mostly PHP micro-app
 
 <br/>
 
+## 🇧🇩 BDApps — the Bangla-first series
+
+| App | What it does | Live |
+|---|---|---|
+| [দিনসাথী (dinsathi)](https://github.com/mahadi2002/dinsathi) | Daily planner & habit tracker — tasks, streaks, focus timer | [Open](https://dinsathi.mahadihasantanmay.com/) |
+| [রুটিন (routine)](https://github.com/mahadi2002/routine) | Trimester planner for university students | — |
+| [Bytewise (বাইটওয়াইজ)](https://github.com/mahadi2002/bytewise) | Interactive programming education platform | [Open](https://bytewise.mahadihasantanmay.com/) |
+| [বাগানবন্ধু (gardenbondhu)](https://github.com/mahadi2002/gardenbondhu) | Gardening platform for new gardeners | — |
+| [IELTS Master BD (শব্দ সোপান)](https://github.com/mahadi2002/ielts-master-bd) | Daily-goal IELTS vocabulary with spaced repetition | [Open](https://ielts-master-bd.mahadihasantanmay.com/) |
+| [পুষ্টিসাথী (pustisathi)](https://github.com/mahadi2002/pustisathi) | Personalized diet plans by body profile and budget | — |
+
+<br/>
+
 ## GitHub Stats
 
 <div align="center">
