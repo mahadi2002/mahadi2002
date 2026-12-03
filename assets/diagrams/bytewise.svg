@@ -1,0 +1,41 @@
+<svg viewBox="0 0 920 150" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="920" height="150" rx="18" fill="#11121b"/>
+  <text x="40" y="33" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b8fa3">What it's for: learning to code through short, interactive lessons</text>
+  
+    <rect x="40" y="52" width="190.5" height="74" rx="12"
+      fill="#1b1d2e" stroke="#64B5F6" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="135.25" y="73" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+      font-size="11" fill="#64B5F6" font-weight="700" letter-spacing="1">STEP 1</text>
+    <text x="135.25" y="94" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6e6f0" font-weight="600">Pick a track</text>
+    
+    <rect x="256.5" y="52" width="190.5" height="74" rx="12"
+      fill="#1b1d2e" stroke="#64B5F6" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="351.75" y="73" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+      font-size="11" fill="#64B5F6" font-weight="700" letter-spacing="1">STEP 2</text>
+    <text x="351.75" y="85" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6e6f0" font-weight="600">Interactive</text>
+    <text x="351.75" y="103" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6e6f0" font-weight="600">lesson</text>
+    
+    <rect x="473" y="52" width="190.5" height="74" rx="12"
+      fill="#1b1d2e" stroke="#64B5F6" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="568.25" y="73" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+      font-size="11" fill="#64B5F6" font-weight="700" letter-spacing="1">STEP 3</text>
+    <text x="568.25" y="85" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6e6f0" font-weight="600">Code &amp; get</text>
+    <text x="568.25" y="103" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6e6f0" font-weight="600">instant feedback</text>
+    
+    <rect x="689.5" y="52" width="190.5" height="74" rx="12"
+      fill="#1b1d2e" stroke="#64B5F6" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="784.75" y="73" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+      font-size="11" fill="#64B5F6" font-weight="700" letter-spacing="1">STEP 4</text>
+    <text x="784.75" y="94" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e6e6f0" font-weight="600">Track progress</text>
+    
+  
+      <line x1="234.5" y1="89" x2="252.5" y2="89" stroke="#565a73" stroke-width="2"/>
+      <polygon points="252.5,84 262.5,89 252.5,94" fill="#565a73"/>
+      
+      <line x1="451" y1="89" x2="469" y2="89" stroke="#565a73" stroke-width="2"/>
+      <polygon points="469,84 479,89 469,94" fill="#565a73"/>
+      
+      <line x1="667.5" y1="89" x2="685.5" y2="89" stroke="#565a73" stroke-width="2"/>
+      <polygon points="685.5,84 695.5,89 685.5,94" fill="#565a73"/>
+      
+</svg>
